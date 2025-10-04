@@ -1,0 +1,68 @@
+[
+  {
+    "id": "beginners",
+    "title": "For Beginners",
+    "description": "Start your journey into AI and Machine Learning with these foundational courses.",
+    "fullCatalogLink": "https://drive.google.com/file/d/1amaRlXuO2IMagPqDdjqyg4Qxq91CpgPU/view?usp=sharing",
+    "courses": [
+      {
+        "id": "ai-intro",
+        "title": "Introduction to Artificial Intelligence",
+        "description": "Grasp the fundamental concepts, history, and applications of AI.",
+        "curriculum": [
+          { "id": "b1_c1", "title": "What is AI?", "description": "Defining intelligence and artificial intelligence." },
+          { "id": "b1_c2", "title": "History of AI", "description": "Key milestones and figures." },
+          { "id": "b1_c3", "title": "Types of AI", "description": "Narrow AI vs. General AI." },
+          { "id": "b1_c4", "title": "Ethical Considerations in AI" }
+        ]
+      },
+      {
+        "id": "ml-basics",
+        "title": "Machine Learning Fundamentals",
+        "description": "Learn the core principles of machine learning, including supervised and unsupervised learning.",
+        "curriculum": [
+          { "id": "b2_c1", "title": "What is Machine Learning?" },
+          { "id": "b2_c2", "title": "Supervised Learning: Regression & Classification" },
+          { "id": "b2_c3", "title": "Unsupervised Learning: Clustering & Dimensionality Reduction" },
+          { "id": "b2_c4", "title": "Introduction to Python for ML" }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "intermediate",
+    "title": "For Intermediate Learners",
+    "description": "Deepen your understanding with more advanced topics and practical applications.",
+    "fullCatalogLink": "https://drive.google.com/file/d/1R4S9m14HHHloPKvHxOe4KqZjWh-Z-AfD/view?usp=sharing",
+    "courses": [
+      {
+        "id": "deep-learning",
+        "title": "Deep Learning Specialization",
+        "description": "Explore neural networks, CNNs, RNNs, and their use cases.",
+        "curriculum": [
+          { "id": "i1_c1", "title": "Introduction to Neural Networks" },
+          { "id": "i1_c2", "title": "Convolutional Neural Networks (CNNs) for Image Recognition" },
+          { "id": "i1_c3", "title": "Recurrent Neural Networks (RNNs) for Sequential Data" }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "advanced",
+    "title": "For Advanced Practitioners",
+    "description": "Master cutting-edge techniques and research areas in AI and ML.",
+    "fullCatalogLink": "https://drive.google.com/file/d/1euuyJOPrTCXLXZQEtgElnF2UZrvny3Pf/view?usp=sharing",
+    "courses": [
+      {
+        "id": "nlp-masterclass",
+        "title": "Natural Language Processing Masterclass",
+        "description": "Advanced NLP techniques including transformers, sentiment analysis, and machine translation.",
+        "curriculum": [
+          { "id": "a1_c1", "title": "Advanced Text Preprocessing" },
+          { "id": "a1_c2", "title": "Transformer Models (BERT, GPT)" },
+          { "id": "a1_c3", "title": "Applications: Chatbots and Translation" }
+        ]
+      }
+    ]
+  }
+]

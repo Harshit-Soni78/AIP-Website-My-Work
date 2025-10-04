@@ -1,0 +1,136 @@
+{
+  "batches": [
+    {
+      "id": "batch-1",
+      "title": "Batch 1 - 10-Day AI Workshop by Harshit Soni",
+      "collaboration": "AIPlaneTech collaborated with MBM University, Jodhpur to provide hands-on experience in AI, ML, and NLP.",
+      "overview": [
+        {
+          "day": "Day 1",
+          "description": "Inauguration and AI Introduction by Prof. Jayashree Vajpai and Shyam Bhushan."
+        },
+        {
+          "day": "Day 2",
+          "description": "Fundamentals of Natural Language Processing (NLP)."
+        },
+        {
+          "day": "Day 3",
+          "description": "Introduction to GitHub and version control systems."
+        },
+        {
+          "day": "Day 4",
+          "description": "Building ultra-basic AI chatbot (without GUI)."
+        },
+        {
+          "day": "Day 5-6",
+          "description": "Implementing neural networks using NumPy and mathematical concepts."
+        },
+        { "day": "Day 7", "description": "AI chatbot with GUI." },
+        {
+          "day": "Day 8",
+          "description": "YouTube comment sentiment analysis."
+        },
+        {
+          "day": "Day 9",
+          "description": "Project presentations - showcasing innovative solutions."
+        },
+        {
+          "day": "Day 10",
+          "description": "Award ceremony and certificate distribution."
+        }
+      ],
+      "projects": [
+        { "name": "Comment Analyzer" },
+        { "name": "Quikk-Notes-AI" },
+        { "name": "Cold Mail Generator" },
+        { "name": "WhatsApp Chat Analyzer" },
+        { "name": "Subscrptify" },
+        { "name": "Python Quiz and Info Bot" },
+        { "name": "Chatbot" },
+        { "name": "Mental Health AI Chatbot" },
+        { "name": "CritiqueCrafter" }
+      ]
+    },
+    {
+      "id": "batch-2",
+      "title": "Batch 2 - 10-Day AI Workshop by Harshit Soni",
+      "collaboration": "AIPlaneTech collaborated with MBM University, Jodhpur to provide hands-on experience in AI, ML, NLP and Image Processing.",
+      "overview": [
+        {
+          "day": "Day 1",
+          "description": "Fundamentals of Natural Language Processing (NLP)."
+        },
+        {
+          "day": "Day 2",
+          "description": "Fundamentals of Natural Language Processing (NLP) Part 2"
+        },
+        {
+          "day": "Day 3",
+          "description": "Introduction to GitHub and version control systems and Building ultra-basic AI chatbot (without GUI)."
+        },
+        {
+          "day": "Day 4",
+          "description": "Implementing neural networks using NumPy and mathematical concepts."
+        },
+        {
+          "day": "Day 5",
+          "description": "AI chatbot with GUI and Half-way project presentations."
+        },
+        {
+          "day": "Day 6",
+          "description": "Getting Started with Image Processing - Intro to OpenCV"
+        },
+        {
+          "day": "Day 7",
+          "description": "Image Processing - Image Segmentation and Object Detection"
+        },
+        {
+          "day": "Day 8",
+          "description": "Image Processing - Image Classification and Face Recognition"
+        },
+        {
+          "day": "Day 9",
+          "description": "Hands-on with Pretrained Models like YOLO"
+        },
+        {
+          "day": "Day 10",
+          "description": "Project presentations - showcasing innovative solutions."
+        },
+        {
+          "day": "Day 11",
+          "description": "Award ceremony and certificate distribution."
+        }
+      ],
+      "projects": [
+        { "name": "Article-summarizer - (Mid-way Project)" },
+        { "name": "Climate-Crisis-Voice-Amplifier - (Mid-way Project)" },
+        { "name": "Cricket quiz nlp - (Mid-way Project)" },
+        { "name": "Mental Health Checkup Chatbot - (Mid-way Project)" },
+        { "name": "Movie Recommendation Chatbot - (Mid-way Project)" },
+        { "name": "Movie-Recommender-System - (Mid-way Project)" },
+        { "name": "NER-GUI Applicatio - (Mid-way Project)" },
+        { "name": "Resume Analyzer - (Mid-way Project)" },
+        { "name": "Social-Media-Post-Distress-Alert - (Mid-way Project)" },
+        { "name": "Text-Summarization - (Mid-way Project)" },
+        { "name": "Text_summarizer - (Mid-way Project)" },
+        { "name": "Twitter-Sentiment-Analysis - (Mid-way Project)" },
+        { "name": "Web Article Summarizer - (Mid-way Project)" },
+        { "name": "AI Summarizer - (Final Project)" },
+        { "name": "Plant disease detection - (Final Project)" },
+        { "name": "Document Analyser Tool - (Final Project)" },
+        { "name": "Waste Classification Model - (Final Project)" },
+        { "name": "WordScan - (Final Project)" },
+        { "name": "Mental Health Guardian - (Final Project)" },
+        { "name": "Resume parser and job maching - (Final Project)" },
+        { "name": "QR_CODE_AUTHENTICATOR - (Final Project)" },
+        { "name": "AttendAI - (Final Project)" },
+        { "name": "GESTURE RECOGNITION FOR BLINd - (Final Project)" },
+        { "name": "Kicklytics - Football  Anaylytics - (Final Project)" },
+        { "name": "AI-Powered Deepfake Detection System - (Final Project)" },
+        {
+          "name": "Face Tracker WebCam with Gesture Controls - (Final Project)"
+        }
+      ]
+    }
+  ]
+}
